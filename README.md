@@ -13,7 +13,7 @@
 
 Audit and rotate operating-system hardware identifiers with deterministic vendor-consistent profiles, pre-write typed backups, exact one-command revert, and a sealed-policy local model boundary gateway (`phantom boundary`).
 
-[![version: 1.1.1](https://img.shields.io/badge/version-1.1.1-e6e1d6?style=flat-square&labelColor=1a1712)](https://github.com/HarperZ9/phantom/releases/latest)
+[![version: 2.0.0](https://img.shields.io/badge/version-2.0.0-e6e1d6?style=flat-square&labelColor=1a1712)](https://github.com/HarperZ9/phantom/releases/latest)
 [![CI](https://github.com/HarperZ9/phantom/actions/workflows/ci.yml/badge.svg)](https://github.com/HarperZ9/phantom/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-Phantom_Proprietary_License-e6e1d6?style=flat-square&labelColor=1a1712)](https://github.com/HarperZ9/phantom/blob/main/LICENSE)
 
@@ -21,11 +21,11 @@ Audit and rotate operating-system hardware identifiers with deterministic vendor
 
 User sovereignty over a personal workstation begins with knowing what local software reads from your hardware and controlling what leaves your machine. Installed applications, telemetry SDKs, and local model clients routinely inspect OS-exposed machine GUIDs, installation timestamps, network MAC prefixes, and raw device tables without surfacing an inventory to the owner. `phantom` turns opaque host fingerprinting into an explicit, auditable, and reversible discipline: `phantom audit` inspects seven hardware and OS identifier sources without elevation, `phantom profile generate` derives vendor-authentic profiles deterministically from a single SHA-256 + ChaCha20 seed, `phantom apply` records a typed pre-write backup before mutating a single OS key, `phantom revert` restores the exact original state on demand or during uninstall, and `phantom boundary` enforces sealed-policy approvals on outbound local LLM traffic.
 
-Inside Zain Dana Harper's Sovereign Epistemics Stack ([harperz9.github.io](https://harperz9.github.io/)), `phantom` operates as the native host-telemetry and local-boundary companion paired with [`BuildLang v2.1.0`](https://github.com/HarperZ9/buildlang) (`GAPS=0` self-hosted Stage-2 zero-C compiler, `BuildOS` zero-C microkernel, `Debuild` `192,797` funcs/s binary lifter, and `N100` `83.8M` ticks/s hardware/kinematics sentinel), [`The Flywheel v2.2.0`](https://github.com/HarperZ9/flywheel) (`31` consolidated packages, `115/115` Three-Plate Oracle recall, `Data Forge` `283.7k` rows/s Merkle-sealed privacy/egress controls), [`The Playground / Superframe v2.1.0`](https://github.com/HarperZ9/superframe) (`40/40` BLD + `600/600` 5-backend GPU shaders + `N102` + `N99` + `254/254` Wave 2 DAW), [`RAW DX12 v7.1.0`](https://github.com/HarperZ9/raw) (`583/583` runtime checks), and [`The Commons / CMMNS v3.12.0`](https://github.com/HarperZ9/cmmns) (`465,147` multimodal records + RFC 6962 `cib-verify`).
+Inside Zain Dana Harper's Sovereign Epistemics Stack ([harperz9.github.io](https://harperz9.github.io/)), `phantom` operates as the native pure-BuildLang host-telemetry and local-boundary companion paired with [`BuildLang v2.2.0`](https://github.com/HarperZ9/buildlang), [`The Flywheel v2.3.0`](https://github.com/HarperZ9/flywheel), [`The Playground / Superframe v2.2.0`](https://github.com/HarperZ9/superframe), [`RAW DX12 v7.3.0`](https://github.com/HarperZ9/raw), and [`The Commons / CMMNS v3.13.0`](https://github.com/HarperZ9/cmmns).
 
 ## Platform Overview
 
-Phantom is a Rust systems CLI and boot-reapply service for Windows and Linux:
+Phantom v2.0.0 is a pure BuildLang (`bld/phantom.bld`, compiled natively via `buildc -O 2`) deterministic systems CLI and boot-reapply service for Windows and Linux:
 
 - **Windows (`Layer 2`):** Rotates five machine-wide OS registry identifiers (`MachineGuid`, `HwProfileGuid`, SQM `MachineId`, `ProductId`, and `InstallDate`) after recording every original value and registry data type to disk.
 - **Linux (`Layer 2`):** Rotates `/etc/machine-id` (and `/var/lib/dbus/machine-id`), `/etc/hostname` + live `sethostname()`, and the link-layer MAC address of each physical network interface, with `phantom.service` reapplying transient link state across reboots.

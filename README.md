@@ -1,7 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarperZ9/phantom/main/docs/art/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/HarperZ9/phantom/main/docs/art/hero-light.svg" alt="phantom: Audit and rotate hardware identifiers with exact backup and revert. Bundles of fine lines carry the work through 5 stations, audit, generate, apply, validate and revert, along a sweeping path into a bright core." width="100%">
-</picture>
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-phantom.svg" alt="phantom: Hardware identifier audit and rotation with exact backup and revert." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://github.com/HarperZ9/flywheel">The Flywheel</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
 
 <p align="center">
   Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
